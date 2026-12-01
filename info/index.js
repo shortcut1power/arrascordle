@@ -62,9 +62,9 @@ window.INFO = {
    "list": "Artist\nTriangle\nSquare\nEgg"
   },
   {
-   "name": "Tahiel",
+   "name": "Pin",
    "image": "info/pfp/13.png",
-   "list": "Certified Arras.io Tank\nTop 10\nGem\nAlpha Pentagon\nBeta Pentagon\nPentagon\nTriangle\nSquare\nEgg"
+   "list": "Artist\nTriangle\nSquare\nEgg"
   },
   {
    "name": "TearD",
